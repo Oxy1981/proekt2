@@ -1,0 +1,72 @@
+/* Базові стилі для асоціації з брендом та місцевістю */
+body {
+    background-color: #e6f7ff; /* Світло-блакитний фон */
+    font-family: 'Verdana', sans-serif;
+    color: #333;
+    padding: 20px;
+}
+
+/* Контейнер картки */
+.artist-card {
+    max-width: 800px;
+    margin: 20px auto;
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Стилізація заголовків */
+h1 {
+    color: #007bff; /* Яскравий синій колір */
+    text-align: center;
+    border-bottom: 3px solid #007bff;
+    padding-bottom: 10px;
+}
+
+h2 {
+    color: #009688; /* Бірюзовий для підзаголовків */
+    margin-top: 25px;
+    font-size: 1.2em;
+}
+
+/* Стилізація відео (iframe) */
+.video-container {
+    text-align: center;
+    /* Адаптивність: гарантує, що відео займе всю доступну ширину контейнера */
+    max-width: 100%; 
+}
+
+.main-video {
+    width: 100%;
+    max-width: 560px; /* Обмеження оригінальної ширини */
+    border-radius: 10px; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Стилізація аудіо-плеєра */
+audio {
+    width: 100%;
+    margin-top: 10px;
+}
+
+/* Стилізація посилань */
+.channel-link {
+    text-align: center;
+}
+
+.channel-link a {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 25px;
+    background-color: #ffc107; /* Жовтий колір для акценту */
+    color: #333;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.channel-link a:hover {
+    background-color: #ffae00;
+}
